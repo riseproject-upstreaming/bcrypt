@@ -136,6 +136,7 @@ jobs:
           path: bcrypt-wheelhouse/
 
   macos:
+    if: false
     needs: [sdist]
     runs-on: macos-15
     strategy:
